@@ -1,0 +1,21 @@
+# Données (trop lourdes, à télécharger sur Kaggle)
+data/
+*.csv
+!docs/*.csv
+
+# Documents de cours et fichiers de travail
+*.pdf
+*.pptx
+*.zip
+Interpretations_a_coller.md
+cellule_lecture_metier.py
+notebooks/06_resultats_captures.py
+PowerBI_*.md
+.build_pptx.js
+docs/*_original.png
+
+# Divers
+.DS_Store
+Thumbs.db
+__pycache__/
+.ipynb_checkpoints/

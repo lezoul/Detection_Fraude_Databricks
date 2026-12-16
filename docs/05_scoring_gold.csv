@@ -1,0 +1,5 @@
+decision,nb_transactions,vraies_fraudes,clients_legitimes,pour_10000_transactions,dont_fraudes_pour_10000,dont_clients_deranges_pour_10000,pct_fraudes_dans_la_decision,pct_des_fraudes_2020
+1. Bloqué,4278,2791,1487,46.1,30.1,16,65.2,63
+2. Vérification client,4420,1277,3143,47.7,13.8,33.9,28.9,28.8
+3. Surveillance (sans gêne),18440,246,18194,198.8,2.7,0,1.3,5.6
+4. Accepté,900406,117,900289,9707.4,1.3,0,0,2.6
